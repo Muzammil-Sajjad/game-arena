@@ -1,0 +1,171 @@
+I want to build the complete frontend of my Final Year Project named “AREENA-HUB”, an indoor sports venue search and booking web application for Pakistan.
+
+Technology Stack (Frontend Only):
+
+React.js
+
+React Router DOM
+
+Tailwind CSS
+
+JavaScript (no backend integration yet)
+
+Dummy / mock data (JSON)
+
+Development Environment:
+
+Use Replit
+
+Create a clean, responsive, and beginner-friendly UI
+
+🔹 Project Requirements:
+
+Build a fully functional frontend UI with proper navigation and reusable components. Backend (Node.js, Express, MongoDB) will be integrated later.
+
+🔹 Pages to Create:
+
+Landing Page
+
+Project name: AREENA-HUB
+
+Tagline: Find & Book Indoor Sports Venues Easily
+
+Hero section with CTA buttons:
+
+“Find Venues”
+
+“Find a Partner”
+
+Authentication Pages
+
+Login Page (email + password UI only)
+
+Register Page (name, email, password, preferred sport)
+
+Home / Venue Listing Page
+
+List indoor sports venues (use dummy data)
+
+Each card should show:
+
+Venue name
+
+Sport type (badminton, futsal, table tennis, squash, etc.)
+
+Location
+
+Price per slot
+
+Rating
+
+“View Details” button
+
+Venue Detail Page
+
+Venue images (static)
+
+Description
+
+Available time slots
+
+Price
+
+Opening & closing hours
+
+“Book Slot” button (UI only)
+
+Booking Page
+
+Select date & time slot
+
+Show booking summary
+
+“Request Booking” button (no payment)
+
+Find a Partner Page
+
+List players using dummy data
+
+Filter by sport & time
+
+“Send Request” button (UI only)
+
+User Dashboard
+
+User profile summary
+
+Booked slots history (dummy)
+
+Partner requests (dummy)
+
+About Page
+
+Purpose of AREENA-HUB
+
+Problem it solves in Pakistan
+
+Contact Page
+
+Simple contact form (UI only)
+
+🔹 UI & Design Guidelines:
+
+Use Tailwind CSS
+
+Clean, minimal, and professional design
+
+Fully responsive (mobile + desktop)
+
+Reusable components:
+
+Navbar
+
+Footer
+
+VenueCard
+
+SlotCard
+
+PlayerCard
+
+🔹 Functional Expectations:
+
+Use React Router for navigation
+
+Use useState & props
+
+No backend or API calls
+
+Use mock JSON data for:
+
+Venues
+
+Slots
+
+Players
+
+Bookings
+
+🔹 Folder Structure:
+src/
+├── components/
+├── pages/
+├── data/
+├── App.jsx
+├── main.jsx
+└── index.css
+
+🔹 Important Notes:
+
+Do NOT include backend code
+
+Do NOT include MongoDB or Express
+
+Keep the code simple and understandable (FYP level)
+
+Add comments for clarity
+
+Build the project step-by-step and ensure it runs successfully in Replit.
+
+End Goal:
+A complete frontend prototype of AREENA-HUB ready for backend integration later using Node.js, Express, and MongoDB.
